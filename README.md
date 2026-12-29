@@ -110,6 +110,8 @@ TAVILY_API_KEY=your_tavily_key_here(optional)
 
 ## 5. Run the program
 
+Ensure both `orchestrator.py` and `configration.py` are in the project root directory, then run:
+
 ```bash
 python orchestrator.py
 ```
