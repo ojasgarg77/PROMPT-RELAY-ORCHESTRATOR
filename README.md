@@ -135,3 +135,10 @@ Known open item:
 
 - If a model repeatedly fails, check that the corresponding API key is valid and that you haven't exceeded that provider's free-tier rate limits.
 - Web search functionality requires a valid TAVILY_API_KEY. If it is absent, the engine seamlessly routes queries straight to local knowledge execution via DirectAnswer to ensure uninterrupted use.
+
+## License
+
+Copyright 2026 ojasgarg77
+
+This project is licensed under the Mozilla Public License 2.0 (MPL-2.0). See the [LICENSE](LICENSE) file for details.
+
